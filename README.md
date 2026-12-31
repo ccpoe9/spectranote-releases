@@ -1,9 +1,9 @@
-# Score releases
+# SpectraNote releases
 
-Installers and release notes for [Score](https://spectranote.ai), the desktop app by SpectraNote, for
-macOS and Windows.
+Installers and release notes for [SpectraNote](https://spectranote.ai) products.
 
-Download the latest version from [spectranote.ai](https://spectranote.ai) or from
-[Releases](https://github.com/ccpoe9/score-releases/releases/latest).
+| Product | What it is |
+| --- | --- |
+| Score | Desktop app for macOS and Windows |
 
 This repository holds no source code.
